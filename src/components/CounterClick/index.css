@@ -1,0 +1,50 @@
+.counter-container{
+    display:flex;
+    flex-direction:column; 
+    align-items:center;
+    justify-content: center;
+    background-color:#f0eeeb;
+    height:100vh;
+    background-size:cover;
+    margin:20px;
+
+} 
+.heading{
+    color:black;
+    font-family: "Roboto";
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    margin:20px;
+
+} 
+.span-element{ 
+    color:rgb(181, 25, 124);
+    font-family: "Roboto";
+    font-size: 45px;
+    font-weight: bold;
+
+}
+.description{ 
+    color:rgb(87, 83, 83);
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: normal; 
+     text-align: center;
+     margin:20px;
+
+
+
+}
+.btn-element{
+    background-color: rgb(13, 112, 178);
+    color:white;
+    padding:10px;
+    margin:3px;
+    border-radius: 2px;
+    border:none;
+    font-size: 10px;
+    font-weight: normal; 
+    border-width: none;
+
+}
